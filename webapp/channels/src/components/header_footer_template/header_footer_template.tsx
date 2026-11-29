@@ -68,7 +68,8 @@ const HeaderFooterNotLoggedIn = (props: Props) => {
         );
     }
 
-    if (config.TermsOfServiceLink) {
+    // Chaeum: hidden while the setting still holds the upstream default (see header_footer_route/footer.tsx)
+    if (config.TermsOfServiceLink && config.TermsOfServiceLink !== 'https://mattermost.com/pl/terms-of-use/') {
         content.push(
             <ExternalLink
                 key='terms_link'

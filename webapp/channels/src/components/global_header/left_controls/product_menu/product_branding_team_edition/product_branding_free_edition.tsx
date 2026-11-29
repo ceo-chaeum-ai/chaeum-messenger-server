@@ -5,11 +5,22 @@ import React from 'react';
 import {useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
 
 import Logo from 'components/common/svg_images_components/logo_dark_blue_svg';
 
 import {LicenseSkus} from 'utils/constants';
+
+// Chaeum: this modified build shows its own site name here, not the Mattermost logo and edition badge
+const SiteNameHeading = styled.span`
+    font-family: 'Metropolis';
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: bold;
+    margin: 0;
+    color: inherit;
+    margin-left: 8px;
+`;
 
 const ProductBrandingFreeEditionContainer = styled.span`
     display: flex;
@@ -43,12 +54,21 @@ const Badge = styled.span`
 
 const ProductBrandingFreeEdition = (): JSX.Element => {
     const license = useSelector(getLicense);
+    const {SiteName} = useSelector(getConfig);
 
     let badgeText = '';
     if (license?.SkuShortName === LicenseSkus.Entry) {
         badgeText = 'ENTRY EDITION';
     } else if (license?.IsLicensed === 'false') {
         badgeText = 'TEAM EDITION';
+    }
+
+    if (license?.IsLicensed === 'false') {
+        return (
+            <ProductBrandingFreeEditionContainer tabIndex={-1}>
+                <SiteNameHeading>{SiteName}</SiteNameHeading>
+            </ProductBrandingFreeEditionContainer>
+        );
     }
 
     return (

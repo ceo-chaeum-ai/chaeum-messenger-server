@@ -27,9 +27,8 @@ const Header = ({alternateLink, backButtonURL, onBackButtonClick}: HeaderProps) 
     const ariaLabel = SiteName || 'Mattermost';
 
     let freeBanner = null;
-    if (license.IsLicensed === 'false') {
-        freeBanner = <><Logo/><span className='freeBadge'>{'TEAM EDITION'}</span></>;
-    } else if (license.SkuShortName === LicenseSkus.Entry) {
+    // Chaeum: this modified build shows its own site name here, not the Mattermost logo and edition badge
+    if (license.SkuShortName === LicenseSkus.Entry) {
         freeBanner = <><Logo/><span className='freeBadge'>{'ENTRY EDITION'}</span></>;
     }
 

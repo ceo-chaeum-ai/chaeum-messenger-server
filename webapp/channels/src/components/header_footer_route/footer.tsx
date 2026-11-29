@@ -10,6 +10,10 @@ import {getConfig} from 'mattermost-redux/selectors/entities/general';
 import './footer.scss';
 import ExternalLink from 'components/external_link';
 
+// Chaeum: the server puts this address back whenever the setting is left empty. This service has its own terms,
+// so the link is shown only once the setting points somewhere else.
+const UPSTREAM_TERMS = 'https://mattermost.com/pl/terms-of-use/';
+
 const Footer = () => {
     const {formatMessage} = useIntl();
 
@@ -26,7 +30,7 @@ const Footer = () => {
                 key='footer-copyright'
                 className='footer-copyright'
             >
-                {`© ${new Date().getFullYear()} Mattermost Inc.`}
+                {`© ${new Date().getFullYear()} Mattermost Inc. · 운영 채움AI`}
             </span>
             {AboutLink && (
                 <ExternalLink
@@ -48,7 +52,7 @@ const Footer = () => {
                     {formatMessage({id: 'web.footer.privacy', defaultMessage: 'Privacy Policy'})}
                 </ExternalLink>
             )}
-            {TermsOfServiceLink && (
+            {TermsOfServiceLink && TermsOfServiceLink !== UPSTREAM_TERMS && (
                 <ExternalLink
                     key='footer-link-terms'
                     className='footer-link'

@@ -33,10 +33,11 @@ describe('ProductBrandingFreeEdition', () => {
         expect(logoElement).toBeInTheDocument();
     });
 
-    test('should show TEAM EDITION for unlicensed', () => {
+    test('should show the site name, not the logo and badge, for unlicensed', () => {
         const state = {
             entities: {
                 general: {
+                    config: {SiteName: 'Test Site'},
                     license: TestHelper.getLicenseMock({
                         IsLicensed: 'false',
                         SkuShortName: '',
@@ -50,9 +51,9 @@ describe('ProductBrandingFreeEdition', () => {
             state,
         );
 
-        expect(screen.getByText('TEAM EDITION')).toBeInTheDocument();
-        const logoElement = container.querySelector('svg');
-        expect(logoElement).toBeInTheDocument();
+        expect(screen.getByText('Test Site')).toBeInTheDocument();
+        expect(screen.queryByText('TEAM EDITION')).not.toBeInTheDocument();
+        expect(container.querySelector('svg')).not.toBeInTheDocument();
     });
 
     test('should show empty badge for Professional license', () => {
