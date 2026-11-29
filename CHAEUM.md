@@ -2,6 +2,8 @@
 
 이 저장소는 [Mattermost](https://github.com/mattermost/mattermost) 서버 v11.1.1 을 채움AI 가 고친 것입니다. Mattermost, Inc. 와는 관계가 없으며, 고친 판은 「채움메신저」라는 이름으로 제공합니다.
 
+Mattermost 는 Mattermost, Inc. 의 상표입니다. 이 서비스는 Mattermost, Inc. 가 만들거나 승인한 것이 아닙니다.
+
 - `upstream` 갈래: Mattermost 원본 v11.1.1
 - `chaeum` 갈래: 원본에 아래 고침을 더한 것
 

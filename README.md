@@ -1,3 +1,7 @@
+> **채움메신저 서버**: 이 저장소는 Mattermost 서버를 채움AI 가 고친 것입니다. 고친 내용과 만드는 법은 [CHAEUM.md](CHAEUM.md) 에 있습니다. 원본의 저작권 표시와 라이선스는 아래 원본 설명과 [LICENSE.txt](LICENSE.txt) 에 그대로 둡니다.
+>
+> Mattermost 는 Mattermost, Inc. 의 상표입니다. 이 서비스는 Mattermost, Inc. 가 만들거나 승인한 것이 아닙니다.
+
 # [![Mattermost logo](https://user-images.githubusercontent.com/7205829/137170381-fe86eef0-bccc-4fdd-8e92-b258884ebdd7.png)](https://mattermost.com)
 
 [Mattermost](https://mattermost.com) is an open core, self-hosted collaboration platform that offers chat, workflow automation, voice calling, screen sharing, and AI integration. This repo is the primary source for core development on the Mattermost platform; it's written in Go and React, runs as a single Linux binary, and relies on PostgreSQL. A new compiled version is released under an MIT license every month on the 16th.
