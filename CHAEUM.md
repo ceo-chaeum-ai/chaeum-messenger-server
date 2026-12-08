@@ -19,7 +19,7 @@ Mattermost 는 Mattermost, Inc. 의 상표입니다. 이 서비스는 Mattermost
 | `channels/app/platform/service.go`, `channels/store/sqlstore` | 위 기능을 끼우는 줄, 길이 검사 |
 | `public/model/config.go` | 기본 사이트 이름 |
 | `i18n/ko.json`, `../webapp/channels/src/i18n/ko.json` | 한국어 화면 낱말 「채널」을 「대화방」으로 바꿨습니다(2026-11-25). 시스템 콘솔 글과 `@channel` 같은 명령어 낱말은 그대로입니다. |
-| `channels/api4/scheduled_post.go`, `channels/app/scheduled_post_job.go`, `../webapp/channels/src/packages/mattermost-redux/src/selectors/entities/scheduled_posts.ts` | 예약 발송 검사 걷음(2026-12-08). 예약 발송을 쓰는지는 설정 `ServiceSettings.ScheduledPosts` 하나로만 정합니다. |
+| `channels/api4/scheduled_post.go`, `channels/app/scheduled_post_job.go`, `config/client.go`, `../webapp/channels/src/packages/mattermost-redux/src/selectors/entities/scheduled_posts.ts` | 예약 발송 검사 걷음(2026-12-08). 예약 발송을 쓰는지는 설정 `ServiceSettings.ScheduledPosts` 하나로만 정합니다. |
 
 ## 만들기
 
