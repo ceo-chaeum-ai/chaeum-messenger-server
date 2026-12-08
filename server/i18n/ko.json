@@ -7806,5 +7806,141 @@
   {
     "id": "api.channel.add_user.to.channel.rejected",
     "translation": "사용자는 대화방에 참여하는데 필요한 속성(attributes)이 없습니다."
+  },
+  {
+    "id": "api.scheduled_posts.feature_disabled",
+    "translation": "예약 발송이 꺼져 있습니다."
+  },
+  {
+    "id": "api.scheduled_posts.license_error",
+    "translation": "예약 발송을 쓸 수 없습니다."
+  },
+  {
+    "id": "app.delete_scheduled_post.delete_error",
+    "translation": "예약 글을 DB 에서 지우지 못했습니다."
+  },
+  {
+    "id": "app.delete_scheduled_post.delete_permission.error",
+    "translation": "이 예약 글을 지울 권한이 없습니다."
+  },
+  {
+    "id": "app.delete_scheduled_post.existing_scheduled_post.not_exist",
+    "translation": "예약 글이 없습니다."
+  },
+  {
+    "id": "app.delete_scheduled_post.get_scheduled_post.error",
+    "translation": "예약 글을 DB 에서 가져오지 못했습니다."
+  },
+  {
+    "id": "app.get_user_team_scheduled_posts.error",
+    "translation": "예약 글을 가져오다 오류가 났습니다."
+  },
+  {
+    "id": "app.save_scheduled_post.channel_deleted.app_error",
+    "translation": "보관된 대화방에는 예약할 수 없습니다."
+  },
+  {
+    "id": "app.save_scheduled_post.restricted_dm.error",
+    "translation": "제한된 개인 메시지에는 예약할 수 없습니다."
+  },
+  {
+    "id": "app.save_scheduled_post.save.app_error",
+    "translation": "예약 글을 저장하다 오류가 났습니다."
+  },
+  {
+    "id": "app.scheduled_post.error_reason.channel_archived",
+    "translation": "대화방이 보관되었습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.channel_not_found",
+    "translation": "대화방이 없습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.invalid_post",
+    "translation": "글 내용이 올바르지 않습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.no_channel_member",
+    "translation": "대화방 구성원이 아닙니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.no_channel_permission",
+    "translation": "대화방에 글을 쓸 권한이 없습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.thread_deleted",
+    "translation": "글타래가 삭제되었습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.unable_to_send",
+    "translation": "메시지를 보내지 못했습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.unknown",
+    "translation": "알 수 없는 오류"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.user_deleted",
+    "translation": "사용자 계정이 삭제되었습니다"
+  },
+  {
+    "id": "app.scheduled_post.error_reason.user_missing",
+    "translation": "사용자가 없습니다"
+  },
+  {
+    "id": "app.scheduled_post.failed_message_detail",
+    "translation": {
+      "other": "- {{.ChannelName}} 대화방 {{.Count}}개. 까닭: {{.ErrorReason}}"
+    }
+  },
+  {
+    "id": "app.scheduled_post.failed_messages",
+    "translation": {
+      "other": "예약 글 {{.Count}}개를 보내지 못했습니다."
+    }
+  },
+  {
+    "id": "app.scheduled_post.permanent_delete_by_user.app_error",
+    "translation": "사용자의 예약 글을 지우지 못했습니다."
+  },
+  {
+    "id": "app.scheduled_post.private_channel",
+    "translation": "비공개 대화방"
+  },
+  {
+    "id": "app.scheduled_post.unknown_channel",
+    "translation": "알 수 없는 대화방"
+  },
+  {
+    "id": "app.update_scheduled_post.existing_scheduled_post.not_exist",
+    "translation": "예약 글이 없습니다."
+  },
+  {
+    "id": "app.update_scheduled_post.get_scheduled_post.error",
+    "translation": "예약 글을 DB 에서 가져오지 못했습니다."
+  },
+  {
+    "id": "app.update_scheduled_post.update.error",
+    "translation": "고친 예약 글을 DB 에 저장하지 못했습니다."
+  },
+  {
+    "id": "app.update_scheduled_post.update_permission.error",
+    "translation": "이 예약 글을 고칠 권한이 없습니다."
+  },
+  {
+    "id": "model.scheduled_post.is_valid.empty_post.app_error",
+    "translation": "빈 글은 예약할 수 없습니다. 메시지나 첨부 파일이 있어야 합니다."
+  },
+  {
+    "id": "model.scheduled_post.is_valid.id.app_error",
+    "translation": "예약 글에 ID 가 있어야 합니다."
+  },
+  {
+    "id": "model.scheduled_post.is_valid.processed_at.app_error",
+    "translation": "처리 시각이 올바르지 않습니다."
+  },
+  {
+    "id": "model.scheduled_post.is_valid.scheduled_at.app_error",
+    "translation": "예약 시각이 올바르지 않습니다."
   }
 ]
