@@ -85,7 +85,7 @@
   },
   {
     "id": "api.admin.test_email.body",
-    "translation": "사용자의 Mattermost 전자우편이 잘 설정되었습니다!"
+    "translation": "사용자의 채움메신저 전자우편이 잘 설정되었습니다!"
   },
   {
     "id": "api.admin.test_email.missing_server",
@@ -97,7 +97,7 @@
   },
   {
     "id": "api.admin.test_email.subject",
-    "translation": "Mattermost - 전자우편 설정 검사 중"
+    "translation": "채움메신저 - 전자우편 설정 검사 중"
   },
   {
     "id": "api.admin.test_s3.missing_s3_bucket",
@@ -341,7 +341,7 @@
   },
   {
     "id": "api.command.invite_people.desc",
-    "translation": "여러분의 Mattermost 팀에게 전자우편 초대를 보내기"
+    "translation": "여러분의 채움메신저 팀에게 전자우편 초대를 보내기"
   },
   {
     "id": "api.command.invite_people.email_invitations_off",
@@ -615,7 +615,7 @@
   },
   {
     "id": "api.command_help.desc",
-    "translation": "Mattermost 도움말 보기"
+    "translation": "채움메신저 도움말 보기"
   },
   {
     "id": "api.command_help.name",
@@ -719,7 +719,7 @@
   },
   {
     "id": "api.command_logout.desc",
-    "translation": "Mattermost 로그아웃"
+    "translation": "채움메신저 로그아웃"
   },
   {
     "id": "api.command_logout.name",
@@ -1501,7 +1501,7 @@
   },
   {
     "id": "api.slackimport.slack_add_channels.merge",
-    "translation": "Slack채널 {{.DisplayName}}이(가) 이미 Mattermost대화방에 활성상태로 존재합니다. 두 대화방은 통합되었습니다.\r\n"
+    "translation": "Slack채널 {{.DisplayName}}이(가) 이미 채움메신저 대화방에 활성상태로 존재합니다. 두 대화방은 통합되었습니다.\r\n"
   },
   {
     "id": "api.slackimport.slack_add_users.created",
@@ -1513,11 +1513,11 @@
   },
   {
     "id": "api.slackimport.slack_add_users.merge_existing",
-    "translation": "전자우편 {{.Email}}, 사용자명 {{.Username}}을 통해 Slack 사용자와 Mattermost에 존재하는 사용자를 통합했습니다.\n"
+    "translation": "전자우편 {{.Email}}, 사용자명 {{.Username}}을 통해 Slack 사용자와 채움메신저에 존재하는 사용자를 통합했습니다.\n"
   },
   {
     "id": "api.slackimport.slack_add_users.merge_existing_failed",
-    "translation": "전자우편 {{.Email}}, 사용자명 {{.Username}}을 통해 Slack 사용자와 Mattermost에 존재하는 사용자를 통합했지만 팀에 추가하지는 못했습니다.\n"
+    "translation": "전자우편 {{.Email}}, 사용자명 {{.Username}}을 통해 Slack 사용자와 채움메신저에 존재하는 사용자를 통합했지만 팀에 추가하지는 못했습니다.\n"
   },
   {
     "id": "api.slackimport.slack_add_users.missing_email_address",
@@ -1837,7 +1837,7 @@
   },
   {
     "id": "api.templates.post_body.button",
-    "translation": "Mattermost에서 답장"
+    "translation": "채움메신저에서 답장"
   },
   {
     "id": "api.templates.reset_body.button",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "api.templates.verify_body.info",
-    "translation": "이 전자우편 주소는 Mattermost 계정을 생성하기 위해 사용되었습니다."
+    "translation": "이 전자우편 주소는 채움메신저 계정을 생성하기 위해 사용되었습니다."
   },
   {
     "id": "api.templates.verify_body.title",
@@ -1917,7 +1917,7 @@
   },
   {
     "id": "api.templates.welcome_body.info",
-    "translation": "이 전자우편 주소는 Mattermost 계정을 생성하는 데 사용되었습니다."
+    "translation": "이 전자우편 주소는 채움메신저 계정을 생성하는 데 사용되었습니다."
   },
   {
     "id": "api.templates.welcome_body.title",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "oauth.gitlab.tos.error",
-    "translation": "GitLab 서비스 약관이 업데이트되었습니다. {{.URL}}으로 이동하여 수락한 다음 Mattermost에 다시 로그인해주세요."
+    "translation": "GitLab 서비스 약관이 업데이트되었습니다. {{.URL}}으로 이동하여 수락한 다음 채움메신저에 다시 로그인해주세요."
   },
   {
     "id": "plugin.api.update_user_status.bad_status",
@@ -4557,11 +4557,11 @@
   },
   {
     "id": "web.error.unsupported_browser.no_longer_support_version",
-    "translation": "해당 버전의 브라우저는 더 이상 Mattermost에서 지원하지 않습니다"
+    "translation": "해당 버전의 브라우저는 더 이상 채움메신저에서 지원하지 않습니다"
   },
   {
     "id": "web.error.unsupported_browser.no_longer_support",
-    "translation": "이 브라우저는 더 이상 Mattermost에서 지원되지 않습니다"
+    "translation": "이 브라우저는 더 이상 채움메신저에서 지원되지 않습니다"
   },
   {
     "id": "web.error.unsupported_browser.min_os_version.windows",
@@ -4605,7 +4605,7 @@
   },
   {
     "id": "web.error.unsupported_browser.download_app_or_upgrade_browser",
-    "translation": "더 나은 경험을 위해 Mattermost 앱을 다운로드하거나 지원되는 브라우저를 사용해 주세요."
+    "translation": "더 나은 경험을 위해 채움메신저 앱을 다운로드하거나 지원되는 브라우저를 사용해 주세요."
   },
   {
     "id": "web.error.unsupported_browser.download",
@@ -5449,7 +5449,7 @@
   },
   {
     "id": "api.bot.teams_channels.add_message_mobile",
-    "translation": "나를 대화하기를 원하는 팀과 대화방에 추가하여 주십시오. 이렇게 하려면 브라우저 또는 Mattermost 데스크탑 앱을 사용하십시오."
+    "translation": "나를 대화하기를 원하는 팀과 대화방에 추가하여 주십시오. 이렇게 하려면 브라우저 또는 채움메신저 데스크탑 앱을 사용하십시오."
   },
   {
     "id": "api.bot.create_disabled",
@@ -6585,7 +6585,7 @@
   },
   {
     "id": "api.templates.invite_body.subTitle",
-    "translation": "팀과 함께 Mattermost에서 협업을 시작하세요"
+    "translation": "팀과 함께 채움메신저에서 협업을 시작하세요"
   },
   {
     "id": "api.templates.email_footer_v2",
@@ -6593,7 +6593,7 @@
   },
   {
     "id": "api.templates.invite_body_footer.title",
-    "translation": "Mattermost는 무엇인가요?"
+    "translation": "채움메신저는 무엇인가요?"
   },
   {
     "id": "api.templates.invite_body_footer.learn_more",
@@ -6997,7 +6997,7 @@
   },
   {
     "id": "api.email_batching.send_batched_email_notification.button",
-    "translation": "Mattermost 열기"
+    "translation": "채움메신저 열기"
   },
   {
     "id": "api.context.remote_id_missing.app_error",
@@ -7357,7 +7357,7 @@
   },
   {
     "id": "api.command_help.success",
-    "translation": "Mattermost는 도구와 팀을 넘나드는 안전한 소통, 협업, 작업 조율을 위한 오픈소스 플랫폼입니다.\nMattermost는 두가지 핵심 도구를 갖고 있습니다:\n\n**Channels** - 1:1 및 그룹 채팅을 통해 팀과의 소통을 유지하세요.\n**[Playbooks](/playbooks)** - 반복가능한 작업들을 구성하여 구체적이고 예측 가능한 결과를 만드세요.\n\n[문서 및 가이드 살펴보기]({{.HelpLink}})"
+    "translation": "채움메신저는 도구와 팀을 넘나드는 안전한 소통, 협업, 작업 조율을 위한 오픈소스 플랫폼입니다.\n채움메신저는 두가지 핵심 도구를 갖고 있습니다:\n\n**대화방** - 1:1 및 그룹 채팅을 통해 팀과의 소통을 유지하세요.\n**[Playbooks](/playbooks)** - 반복가능한 작업들을 구성하여 구체적이고 예측 가능한 결과를 만드세요.\n\n[문서 및 가이드 살펴보기]({{.HelpLink}})"
   },
   {
     "id": "api.error_set_first_admin_complete_setup",
@@ -7597,7 +7597,7 @@
   },
   {
     "id": "api.templates.invite_body_footer.info",
-    "translation": "Mattermost는 안전한 팀 협업을 지원하는 유연한 오픈소스 메시징 플랫폼입니다."
+    "translation": "채움메신저는 안전한 팀 협업을 지원하는 유연한 오픈소스 메시징 플랫폼입니다."
   },
   {
     "id": "api.templates.email_us_anytime_at",
@@ -7834,6 +7834,10 @@
   {
     "id": "app.get_user_team_scheduled_posts.error",
     "translation": "예약 글을 가져오다 오류가 났습니다."
+  },
+  {
+    "id": "app.notification.footer.infoLogin",
+    "translation": "채움메신저에 로그인"
   },
   {
     "id": "app.save_scheduled_post.channel_deleted.app_error",

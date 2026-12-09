@@ -327,7 +327,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
                 id='get_app.ifNothingPrompts'
                 defaultMessage='You can view {siteName} in the desktop app or continue in your web browser.'
                 values={{
-                    siteName: this.props.enableCustomBrand ? '' : ' Mattermost',
+                    siteName: '채움메신저', // 채움: 제품 이름(사이트 이름 설정과 상관없이)
                 }}
             />
         );
@@ -337,7 +337,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
                     id='get_app.ifNothingPromptsMobile'
                     defaultMessage='You can view {siteName} in the mobile app or continue in your web browser.'
                     values={{
-                        siteName: this.props.enableCustomBrand ? '' : ' Mattermost',
+                        siteName: '채움메신저', // 채움: 제품 이름(사이트 이름 설정과 상관없이)
                     }}
                 />
             );
