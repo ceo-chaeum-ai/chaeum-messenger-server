@@ -769,7 +769,35 @@ func searchPostsInAllTeams(c *Context, w http.ResponseWriter, r *http.Request) {
 	searchPosts(c, w, r, "")
 }
 
+// searchAsUser returns the user whose channel memberships scope a search. A system admin may pass
+// ?as_user_id=<id> to search with that user's memberships (Chaeum: an assistant searching on its owner's behalf
+// without holding the owner's token). Everyone else searches as themselves.
+func searchAsUser(c *Context, r *http.Request) string {
+	asUserID := r.URL.Query().Get("as_user_id")
+	if asUserID == "" {
+		return c.AppContext.Session().UserId
+	}
+	if !model.IsValidId(asUserID) {
+		c.SetInvalidURLParam("as_user_id")
+		return ""
+	}
+	if !c.App.SessionHasPermissionTo(*c.AppContext.Session(), model.PermissionManageSystem) {
+		c.SetPermissionError(model.PermissionManageSystem)
+		return ""
+	}
+	if _, err := c.App.GetUser(asUserID); err != nil {
+		c.Err = err
+		return ""
+	}
+	return asUserID
+}
+
 func searchPosts(c *Context, w http.ResponseWriter, r *http.Request, teamId string) {
+	userID := searchAsUser(c, r)
+	if c.Err != nil {
+		return
+	}
+
 	var params model.SearchParameter
 	if jsonErr := json.NewDecoder(r.Body).Decode(&params); jsonErr != nil {
 		c.Err = model.NewAppError("searchPosts", "api.post.search_posts.invalid_body.app_error", nil, "", http.StatusBadRequest).Wrap(jsonErr)
@@ -810,10 +838,11 @@ func searchPosts(c *Context, w http.ResponseWriter, r *http.Request, teamId stri
 	auditRec := c.MakeAuditRecord(model.AuditEventSearchPosts, model.AuditStatusFail)
 	defer c.LogAuditRecWithLevel(auditRec, app.LevelAPI)
 	model.AddEventParameterAuditableToAuditRec(auditRec, "search_params", params)
+	model.AddEventParameterToAuditRec(auditRec, "as_user_id", userID)
 
 	startTime := time.Now()
 
-	results, err := c.App.SearchPostsForUser(c.AppContext, terms, c.AppContext.Session().UserId, teamId, isOrSearch, includeDeletedChannels, timeZoneOffset, page, perPage)
+	results, err := c.App.SearchPostsForUser(c.AppContext, terms, userID, teamId, isOrSearch, includeDeletedChannels, timeZoneOffset, page, perPage)
 
 	elapsedTime := float64(time.Since(startTime)) / float64(time.Second)
 	metrics := c.App.Metrics()
@@ -828,7 +857,7 @@ func searchPosts(c *Context, w http.ResponseWriter, r *http.Request, teamId stri
 	}
 
 	clientPostList := c.App.PreparePostListForClient(c.AppContext, results.PostList)
-	clientPostList, err = c.App.SanitizePostListMetadataForUser(c.AppContext, clientPostList, c.AppContext.Session().UserId)
+	clientPostList, err = c.App.SanitizePostListMetadataForUser(c.AppContext, clientPostList, userID)
 	if err != nil {
 		c.Err = err
 		return

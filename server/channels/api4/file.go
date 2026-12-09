@@ -793,6 +793,11 @@ func searchFilesInAllTeams(c *Context, w http.ResponseWriter, r *http.Request) {
 }
 
 func searchFiles(c *Context, w http.ResponseWriter, r *http.Request, teamID string) {
+	userID := searchAsUser(c, r)
+	if c.Err != nil {
+		return
+	}
+
 	var params model.SearchParameter
 	jsonErr := json.NewDecoder(r.Body).Decode(&params)
 	if jsonErr != nil {
@@ -833,7 +838,7 @@ func searchFiles(c *Context, w http.ResponseWriter, r *http.Request, teamID stri
 
 	startTime := time.Now()
 
-	results, err := c.App.SearchFilesInTeamForUser(c.AppContext, terms, c.AppContext.Session().UserId, teamID, isOrSearch, includeDeletedChannels, timeZoneOffset, page, perPage)
+	results, err := c.App.SearchFilesInTeamForUser(c.AppContext, terms, userID, teamID, isOrSearch, includeDeletedChannels, timeZoneOffset, page, perPage)
 
 	elapsedTime := float64(time.Since(startTime)) / float64(time.Second)
 	metrics := c.App.Metrics()
