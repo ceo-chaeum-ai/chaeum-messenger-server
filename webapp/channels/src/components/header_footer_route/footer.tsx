@@ -40,7 +40,7 @@ const Footer = () => {
                     alt=''
                     style={{width: '16px', height: '16px', marginRight: '3px', verticalAlign: 'top'}}
                 />
-                {'채움AI'}
+                {'채움에이아이'}
             </span>
             {AboutLink && (
                 <ExternalLink

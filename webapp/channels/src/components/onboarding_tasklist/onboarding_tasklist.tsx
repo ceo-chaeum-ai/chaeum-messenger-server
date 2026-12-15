@@ -60,8 +60,9 @@ const TaskItems = styled.div`
     }
 
     h1 {
-        font-size: 20px;
-        padding: 0 24px;
+        font-size: 16px;
+        letter-spacing: -0.01em;
+        padding: 0 20px 0 24px;
         margin: 0;
     }
 
