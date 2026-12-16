@@ -131,15 +131,12 @@ export default class ChannelMentionProvider extends Provider {
     handlePretextChanged(pretext: string, resultCallback: ResultsCallback<Channel>) {
         this.resetRequest();
 
-        const captured = (/\B(~([^~\r\n]*))$/i).exec(pretext.toLowerCase());
+        // Only at the start of a line or after whitespace. \B also matches right after Hangul
+        // (JavaScript treats it as a non-word character), so "10시~" used to open the list.
+        const captured = (/(?:^|\s)(~([^~\r\n]*))$/i).exec(pretext.toLowerCase());
 
         if (!captured) {
             // Not a channel mention
-            return false;
-        }
-
-        if (captured.index > 0 && pretext[captured.index - 1] === '~') {
-            // Multiple ~'s in a row so let's return and not show the autocomplete
             return false;
         }
 
@@ -161,7 +158,7 @@ export default class ChannelMentionProvider extends Provider {
             return false;
         }
 
-        if (this.lastCompletedWord && captured[0].startsWith(this.lastCompletedWord)) {
+        if (this.lastCompletedWord && captured[1].startsWith(this.lastCompletedWord)) {
             // It appears we're still matching a channel handle that we already completed
             return false;
         }

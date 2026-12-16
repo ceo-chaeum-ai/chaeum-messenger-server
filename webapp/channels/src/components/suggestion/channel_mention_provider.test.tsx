@@ -94,6 +94,15 @@ describe('ChannelMentionProvider.handlePretextChanged', () => {
     });
 
     describe('strikethrough text', () => {
+        test.each(['10시~', '10시~11시', 'a~town', '(~town', '.~town'])('should not match in the middle of a word: %s', (text) => {
+            expect(provider.handlePretextChanged(text, resultsCallback)).toEqual(false);
+            expect(autocompleteChannels).not.toHaveBeenCalled();
+        });
+
+        test.each(['~town', '회의는 ~town', '첫 줄\n~town', '~~지움~~ ~town', '10~ ~town'])('should match at the start of a line or after whitespace: %s', (text) => {
+            expect(provider.handlePretextChanged(text, resultsCallback)).toEqual(true);
+        });
+
         test('should not match the start of strikethrough text', () => {
             const matched = provider.handlePretextChanged('~~', resultsCallback);
 
