@@ -121,7 +121,8 @@ const FormattedOption = (props: ChannelOption & {className: string; isSingleValu
 
         const deactivated = user.delete_at ? ` - ${formatMessage({id: 'channel_switch_modal.deactivated', defaultMessage: 'Deactivated'})}` : '';
 
-        if (details.display_name && !teammate?.is_bot) {
+        // Chaeum: bots show their display name too (with @username below).
+        if (details.display_name) {
             description = `@${user.username}${deactivated}`;
         } else {
             name = user.username;

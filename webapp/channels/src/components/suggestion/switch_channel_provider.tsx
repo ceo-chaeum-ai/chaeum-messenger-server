@@ -290,7 +290,8 @@ export const SwitchChannelSuggestion = React.forwardRef<HTMLLIElement, Props>(({
             deactivated = (' - ' + formatMessage({id: 'channel_switch_modal.deactivated', defaultMessage: 'Deactivated'}));
         }
 
-        if (channel.display_name && !(teammate && teammate.is_bot)) {
+        // Chaeum: bots show their display name too (with @username below), so the names people search by are the names they see.
+        if (channel.display_name) {
             description = '@' + teammate.username + deactivated;
         } else {
             name = teammate.username;
